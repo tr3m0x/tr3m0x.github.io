@@ -6,7 +6,7 @@ tags:
   - hacksmarter
   - AD
 image: /assets/img/posts/maritiniad/cover.png
-difficulty: start
+difficulty: easy
 categories:
   - Writeups
   - HackSmarter
