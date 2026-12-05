@@ -12,7 +12,7 @@ categories:
   - HackSmarter
   - AD Exploitation
 author: tr3m0x
-permalink: /blog/writeups/hsm/
+permalink: /blog/writeups/hsm/martiniad/
 published: true
 ---
 

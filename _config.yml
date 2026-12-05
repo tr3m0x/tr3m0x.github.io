@@ -4,7 +4,7 @@ timezone: Africa/Tunis
 title: tr3m0x
 tagline: Writeups, CTF solutions, and cheatsheets.
 description: Writeups, CTF solutions, and cheatsheets.
-url: https://tr3m0x.github.io
+url: https://tr3m0x.me
 github:
   username: tr3m0x
 social:
@@ -71,7 +71,7 @@ assets:
 pwa:
   enabled: true
   cache:
-    enabled: true
+    enabled: false
     deny_paths: null
 paginate: 10
 baseurl: ''
