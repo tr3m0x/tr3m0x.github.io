@@ -317,7 +317,7 @@ RDP         10.1.214.131    3389   NORTHJMP01       [+] northbridge.corp\_svraut
 
 ### Enumerating Writable Objects
 
-Using RustyAD, I checked what objects `_svrautomationsvc` had write access to.
+Using RustyAD (mu own implementation of bloodyAD in rust), I checked what objects `_svrautomationsvc` had write access to.
 
 ```zsh
 ┌──(tr3m0x㉿kali)-[~/Security/HackSmarter/NorthBridge]
@@ -376,7 +376,7 @@ BloodHound showed that the `NORTHJMP01PRIV` group — containing `gcookT1`, `mle
 
 ![bh_jmp_priv](/assets/img/posts/northBridge/bh_jmp_priivleged_users.png)
 
-I used S4U2Proxy to request a service ticket impersonating `smccormickT1` on NORTHJMP01.
+Requested a service ticket impersonating `smccormickT1` on NORTHJMP01.
 
 ```zsh
 ┌──(tr3m0x㉿kali)-[~/Security/HackSmarter/NorthBridge]
